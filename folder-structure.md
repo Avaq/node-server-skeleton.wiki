@@ -9,11 +9,11 @@ root/
 ├─ bin/            - Place to put command-line access points.
 ├─ src/
 │  ├─ actions/     - Route end-points.
-│  └─ models/      - Place to put TComb models.
-│     └─ types/    - Place to put TComb type-enhancements used by models.
+│  ├─ models/      - Place to put TComb models.
 │  ├─ routes/      - Routes for loading into app.js.
 │  ├─ processes/   - Place to put complex, long-running processes.
 │  ├─ services/    - Place to put services.
+│  ├─ types/       - Place to put TComb type-enhancements used by models.
 │  ├─ util/        - Place to put utilities.
 │  ├─ app.js       - Server entry-point.
 │  └─ index.js     - Main entry point.
