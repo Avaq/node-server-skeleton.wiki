@@ -10,7 +10,7 @@ root/
 ├─ src/
 │  ├─ actions/     - Route end-points.
 │  ├─ routes/      - Routes for loading into app.js.
-│  ├─ processes/   - Place to put complex, long-running processes, usually accessed by ../bin.
+│  ├─ processes/   - Place to put complex, long-running processes.
 │  ├─ services/    - Place to put services.
 │  ├─ util/        - Place to put utilities.
 │  ├─ app.js       - Server entry-point.
