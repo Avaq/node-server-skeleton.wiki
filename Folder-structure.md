@@ -22,7 +22,7 @@ root/
 
 ## Action structure
 
-I like to map the folder structure of my actions as closely as possible to the URLs that lead to calling them. For example: `GET /user/1/friends/1` would be [dispatched](#dispatch) to the action living in `actions/user/friends/read.js`. The name "read" is based on the fact that this is a `GET` request (cRud). Naming conventions I use for other types of requests are listed below.
+I like to map the folder structure of my actions as closely as possible to the URLs that lead to calling them. For example: `GET /user/1/friends/1` would be [dispatched](#dispatch) to the action living in `actions/user/friends/read.js`. The name "read" is based on the fact that this is a `GET` request (C**R**UD). Naming conventions I use for other types of requests are listed below.
 
 ## Action naming
 
