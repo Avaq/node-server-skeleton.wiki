@@ -6,18 +6,19 @@ So take this article as a suggestion, rather than a how-to.
 
 ```txt
 root/
+├─ bin/            - Place to put command-line access points.
 ├─ src/
-│  ├─ actions/     - Redux action creators
-│  ├─ components/  - Dumb React component
-│  ├─ containers/  - Smart React components
-│  ├─ reducers/    - Redux state reducers
-│  ├─ util.js      - Common utility functions, extensions on Ramda
-│  └─ index.js     - Context-unaware entry point
-├─ tests/
-│  ├─ config/      - Unit test environment configuration files
-│  ├─ integration/ - Test definitions run against a browser
-│  └─ unit/        - Test definitions run against node
-└─ build.js        - Browser-aware main entry point
+│  ├─ actions/     - Route end-points.
+│  ├─ routes/      - Routes for loading into app.js.
+│  ├─ processes/   - Place to put complex, long-running processes, usually accessed by ../bin.
+│  ├─ services/    - Place to put services.
+│  ├─ util/        - Place to put utilities.
+│  ├─ app.js       - Server entry-point.
+│  └─ index.js     - Main entry point.
+└─ test/
+   ├─ integration/ - Integration tests
+   ├─ unit/        - Unit tests
+   └─ index.js     - Test runner
 ```
 
 ## Action structure
