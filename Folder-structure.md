@@ -29,7 +29,7 @@ I like to map the folder structure of my actions as closely as possible to the U
 method | url              | name     | description
 ------:|:-----------------|:---------|:-----------------------------------------
 POST   | /collection      | create   | insert a new item into the collection
-GET    | /collection      | index    | read get the entire collection
+GET    | /collection      | index    | read the entire collection
 GET    | /collection/item | read     | read an item within the collection
 PUT    | /collection      | replace  | replace an entire collection
 PUT    | /collection/item | update   | replace an item within the collection
