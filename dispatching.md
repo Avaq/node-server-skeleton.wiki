@@ -24,5 +24,5 @@ There is `framework/dispatch`:
 
 ```js
 import dispatch from '../framework/dispatch';
-router.get('/it', dispatch('actions/it/read'));
+router.get('/it', dispatch('it/read'));
 ```
