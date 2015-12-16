@@ -12,7 +12,7 @@ router.get('it', (req, res) => {
 });
 ```
 
-A router-file can quickly grow large. I therefore like to separate my end-points (the middleware that actually does the responding) into ["action" files](/Avaq/node-server-skeleton/wiki/folder-structure).
+A router-file can quickly grow large. I therefore like to separate my end-points (the middleware that actually does the responding) into ["action" files](/Avaq/node-server-skeleton/wiki/folder-structure#action-structure).
 
 In order to replace the common pattern that arises:
 
