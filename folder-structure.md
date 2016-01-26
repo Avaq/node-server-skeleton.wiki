@@ -25,7 +25,7 @@ root/
 
 ## Action structure
 
-I like to map the folder structure of my actions as closely as possible to the URLs that lead to calling them. For example: `GET /user/1/friends/1` would be [dispatched](/Avaq/node-server-skeleton/wiki/dispatching) to the action living in `actions/user/friends/read.js`. The name "read" is based on the fact that this is a `GET` request (C**R**UD). Naming conventions I use for other types of requests are listed below.
+I like to map the folder structure of my actions as closely as possible to the URLs that lead to calling them. For example: `GET /users/1/friends/1` would be [dispatched](/Avaq/node-server-skeleton/wiki/dispatching) to the action living in `actions/users/friends/read.js`. The name "read" is based on the fact that this is a `GET` request (C**R**UD). Naming conventions I use for other types of requests are listed below.
 
 ## Action naming
 
